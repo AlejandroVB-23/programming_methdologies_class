@@ -66,3 +66,29 @@ print( "Motocicleta eliminda: ", popped_motorcycle)
 second_motorcycle = motorcycles.pop(0)
 print("Lista de motos despues de pop inicial: ", motorcycles)
 print("Moto eliminada: ", second_motorcycle)
+
+#Eliminar elementos de una lista por valor
+motorcycles=["mortalika", "ducati", "hd"]
+print(motorcycles)
+motorcycles.remove("ducati")
+print(motorcycles)
+
+#Ordenar Listas
+cars=["bmw", "toyota", "kia", "ford"]
+print(cars)
+cars.sort()
+print(cars)
+
+cars.sort(reverse=True)
+print(cars)
+
+print(len(cars))
+
+laptops=["hp", "asus", "lenovo", "dell"]
+print(laptops)
+laptops.reverse()
+print(laptops)
+
+
+sorted_laptops=sorted(laptops)
+print(sorted_laptops)
