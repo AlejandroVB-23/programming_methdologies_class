@@ -24,3 +24,9 @@ players = ['charles', 'martina', 'florence', 'eli']
 players_2 = players[:]
 players_3 = list(players)
 players_4 = players.copy()
+
+cars = ["bwm", "toyota", "volkswagen", "porche"]
+print(cars)
+cars[0]="bmw" 
+cars[3]="porsche"
+print(cars)
