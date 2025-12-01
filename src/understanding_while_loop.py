@@ -16,8 +16,11 @@ while True: # While ifnito
             break
         else:
             print("Nopa, otro numero")
-    except:
+    except ValueError:
         print("Caracter Invalido, ingresa un numero")
+    except KeyboardInterrupt:
+        print("\nSe interrumpio el codigo por el usuario")
+        break
         
 print("Claro que si pa")
 

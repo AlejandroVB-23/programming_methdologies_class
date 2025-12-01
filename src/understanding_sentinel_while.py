@@ -7,7 +7,7 @@
 print("\n Captua de Importas")
 print("Ingresa 'exit' para salir")
 counter = 0
-sum = 0.0
+sum_values  = 0.0
 minimum = None
 maximum = None 
 
@@ -23,13 +23,13 @@ while True:
         continue # No prosigue el codigo y regresa al inicio del while
 
     counter+=1 # Counter = counter + 1 (Contador)
-    sum+=quantity # sum = sum + quantity (acumulador)
+    sum_values +=quantity # sum = sum + quantity (acumulador)
 
     if minimum is None or quantity < minimum:
         minimum = quantity
     if maximum is None or quantity > maximum:
         maximum = quantity
 print(counter)
-print(sum)
+print(sum_values)
 print(maximum)
 print(minimum)
